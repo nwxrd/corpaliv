@@ -10,7 +10,7 @@ extensions.configure<org.gradle.testing.jacoco.plugins.JacocoPluginExtension> {
 }
 
 val corpalivApiBaseUrl = providers.gradleProperty("CORPALIV_API_BASE_URL")
-    .orElse("http://10.0.2.2:8080/")
+    .orElse("http://10.0.2.2:9080/")
 
 android {
     namespace = "cl.duoc.corpaliv_grupo9"
